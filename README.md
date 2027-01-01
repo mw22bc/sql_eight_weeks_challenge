@@ -1,9 +1,4 @@
-# sql_eight_week_challenge
-SQL solutions and business insights for the 8 Week SQL Challenge by Danny Ma, built using PostgreSQL.
-
-
-
-#🍜 8 Week SQL Challenge
+# 🍜 8 Week SQL Challenge
 
 This repository contains my SQL solutions, data exploration, and business insights for the **[8 Week SQL Challenge](https://8weeksqlchallenge.com)** by Danny Ma.
 All queries are written and tested in PostgreSQL, focusing on clean, readable code and actionable business recommendations.
