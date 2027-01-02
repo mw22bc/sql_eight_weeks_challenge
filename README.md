@@ -16,31 +16,23 @@ All queries are written and tested in PostgreSQL, focusing on clean, readable co
 
 • Data Transformation: CASE WHEN, date/time manipulation (INTERVAL), type casting
 
-📂 Case Studies
+## 📂 Case Studies
 
 
-#	Case Study	Status	Key Focus Areas
-1  Case Study #1: Danny's Diner	🚧 In Progress	Customer spending patterns, visit frequency, loyalty program points
-2
-	Case Study #2: Pizza Runner	⏳ Upcoming	Data cleaning, delivery metrics, ingredient optimization
-3
-	Case Study #3: Foodie-Fi	⏳ Upcoming	Subscription churn, customer journey analysis
-4
-	Case Study #4: Data Bank	⏳ Upcoming	Customer node allocation, financial transaction metrics
-5
-	Case Study #5: Data Mart	⏳ Upcoming	Before & after sales impact analysis
-6
-	Case Study #6: Clique Bait	⏳ Upcoming	Funnel analysis, product conversion rates
-7
-	Case Study #7: Balanced Tree Clothing Co.	⏳ Upcoming	Sales performance, product penetration, transaction analysis
-8
-	Case Study #8: Fresh Segments	⏳ Upcoming	Interest metrics, segment composition
+| # | Case Study | Status | Key Focus Areas |
+| :--- | :--- | :---: | :--- |
+| 1 | **[Case Study #1: Danny's Diner](./case-study-1-dannys-diner)** | 🚧 In Progress | Customer spending patterns, visit frequency, loyalty program points |
+| 2 | Case Study #2: Pizza Runner | ⏳ Upcoming | Data cleaning, delivery metrics, ingredient optimization |
+| 3 | Case Study #3: Foodie-Fi | ⏳ Upcoming | Subscription churn, customer journey analysis |
+| 4 | Case Study #4: Data Bank | ⏳ Upcoming | Customer node allocation, financial transaction metrics |
+| 5 | Case Study #5: Data Mart | ⏳ Upcoming | Before & after sales impact analysis |
+| 6 | Case Study #6: Clique Bait | ⏳ Upcoming | Funnel analysis, product conversion rates |
+| 7 | Case Study #7: Balanced Tree Clothing Co. | ⏳ Upcoming | Sales performance, product penetration, transaction analysis |
+| 8 | Case Study #8: Fresh Segments | ⏳ Upcoming | Interest metrics, segment composition |
 
-📂 Case StudiesExportera till Kalkylark
-(Click on a completed or in-progress case study above to view the Entity Relationship Diagram, SQL queries, query outputs, and business insights.)
 
-💻 Environment & Tools
+## 💻 Environment & Tools
 
 • Database: PostgreSQL
-• SQL Client: pgAdmin / DBeaver (byt ut mot det verktyg du själv använder)
+• SQL Client: pgAdmin 
 • Diagramming: dbdiagram.io / Mermaid.js
